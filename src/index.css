@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* Accordian Starts */
+
+.accordian-container {
+  width: 70%;
+  margin: 50px auto;
+  padding: 16px;
+  box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.1);
+}
+.accordian {
+  margin: 16px 0;
+}
+.question,
+.answer {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 8px;
+  margin: 2px 0;
+}
+.question {
+  cursor: pointer;
+}
+.downward-caret-icon {
+  font-size: 20px;
+}
+
+/* Accordian Ends */
